@@ -28,7 +28,7 @@ A polished Python GUI quiz game built with Tkinter featuring random math and cal
 ## 🚀 How to Run
 
 ```bash
-python main.py
+python MathQuizGame.py
 ```
 
 Make sure Python is installed.
